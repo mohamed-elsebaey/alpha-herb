@@ -21,7 +21,7 @@ function OurFarms() {
 
             <div className="sm mt-8 flex flex-col sm:flex-row sm:space-x-4 sm:px-0 lg:mt-12">
               <Link
-                href="https://namaa-invest.com/"
+                href="https://www.namaafarms.com/"
                 target="_blank"
                 className="relative mt-4 rounded-lg bg-orange-500 px-6 py-2 font-medium text-white shadow transition hover:bg-orange-600"
               >
@@ -47,7 +47,7 @@ function OurFarms() {
                 </div>
                 Visit Website
               </Link>
-              <Link href='https://namaa-invest.com/about-us' target="_blank" className="mt-4 flex items-center rounded-lg border-2 border-white px-6 py-2 font-medium transition hover:border-transparent hover:bg-primary hover:text-white">
+              <Link href='https://www.namaafarms.com/' target="_blank" className="mt-4 flex items-center rounded-lg border-2 border-white px-6 py-2 font-medium transition hover:border-transparent hover:bg-primary hover:text-white">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   className="mr-2 h-5 w-5"
