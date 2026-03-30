@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: "Alpha Herb",
     images: [
       {
-        url: "opengraph-image.png",
+        url: "opengraph-image.webp",
         width: 1200,
         height: 630,
         alt: "Alpha Herb - Premium Herbs",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     title: "Alpha Herb - Premium Medicinal & Aromatic Herbs Supplier",
     description:
       "Discover the healing power of nature with Alpha Herb. Leading supplier of bulk medicinal and aromatic herbs.",
-    images: ["opengraph-image.png"],
+    images: ["opengraph-image.webp"],
   },
 };
 
