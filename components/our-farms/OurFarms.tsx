@@ -19,11 +19,11 @@ function OurFarms() {
               governorate.
             </p>
 
-            <div className="sm mt-8 flex flex-col sm:flex-row sm:space-x-4 sm:px-0 lg:mt-12">
+            <div className="mt-8 flex flex-row flex-wrap justify-center gap-4 px-2 sm:px-0 lg:mt-12">
               <Link
                 href="https://www.namaafarms.com/"
                 target="_blank"
-                className="relative mt-4 rounded-lg bg-orange-500 px-6 py-2 font-medium text-white shadow transition hover:bg-orange-600"
+                className="relative rounded-lg bg-orange-500 px-6 py-2 font-medium text-white shadow transition hover:bg-orange-600"
               >
                 <div className="-scale-x-100 absolute left-0 -bottom-10 hidden h-10 w-10 -rotate-12 md:inline-flex">
                   <svg
@@ -47,7 +47,7 @@ function OurFarms() {
                 </div>
                 Visit Website
               </Link>
-              <Link href='https://www.namaafarms.com/' target="_blank" className="mt-4 flex items-center rounded-lg border-2 border-white px-6 py-2 font-medium transition hover:border-transparent hover:bg-primary hover:text-white">
+              <Link href='https://www.namaafarms.com/' target="_blank" className="flex items-center rounded-lg border-2 border-white px-6 py-2 font-medium transition hover:border-transparent hover:bg-primary hover:text-white">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   className="mr-2 h-5 w-5"
@@ -66,7 +66,7 @@ function OurFarms() {
           </div>
         </div>
       </div>
-      <div className="group relative mx-auto -mt-40 mb-20 hidden w-full max-w-3xl overflow-hidden rounded-xl border-8 border-white bg-emerald-400 shadow-lg md:block">
+      <div className="group relative mx-auto -mt-16 mb-20 w-[calc(100%-2rem)] max-w-3xl overflow-hidden rounded-xl border-4 border-white bg-emerald-400 shadow-lg sm:-mt-28 sm:w-[calc(100%-3rem)] md:-mt-40 md:w-full md:border-8">
         {/* <div className="absolute inset-0 z-10 flex cursor-pointer items-center justify-center duration-500 hover:scale-110 hover:text-white">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -89,9 +89,7 @@ function OurFarms() {
         {/* <Video src={getStarted} accentColor="#115934"/> */}
         <iframe
           src="https://player.cloudinary.com/embed/?public_id=Alphaherb-videos%2FnamaaEn&cloud_name=dyryptpqq&player[showLogo]=false"
-          width="755"
-          height="425"
-          className="bg-white"
+          className="aspect-video w-full bg-white"
           allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
           loading="lazy"
           // undefined
