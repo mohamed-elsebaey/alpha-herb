@@ -25,7 +25,7 @@ function OurFarms() {
                 target="_blank"
                 className="relative rounded-lg bg-orange-500 px-6 py-2 font-medium text-white shadow transition hover:bg-orange-600"
               >
-                <div className="-scale-x-100 absolute left-0 -bottom-10 hidden h-10 w-10 -rotate-12 md:inline-flex">
+                <div className="-scale-x-100 absolute left-0 -bottom-10 inline-flex h-10 w-10 -rotate-12">
                   <svg
                     viewBox="0 0 82 35"
                     fill="none"
@@ -47,7 +47,7 @@ function OurFarms() {
                 </div>
                 Visit Website
               </Link>
-              <Link href='https://www.namaafarms.com/' target="_blank" className="flex items-center rounded-lg border-2 border-white px-6 py-2 font-medium transition hover:border-transparent hover:bg-primary hover:text-white">
+              <Link href='https://www.namaafarms.com/' target="_blank" className="hidden items-center rounded-lg border-2 border-white px-6 py-2 font-medium transition hover:border-transparent hover:bg-primary hover:text-white sm:flex">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   className="mr-2 h-5 w-5"
