@@ -29,7 +29,7 @@ function ContactUs() {
                   Our Location
                 </h4>
                 <p className="text-base ">
-                  Sidi Salem, Kafr El-Sheikh Governorate, Egypt
+                  Building A6 - Ashgar Darna, Maadi Ring Road - Cairo
                 </p>
               </div>
             </div>
